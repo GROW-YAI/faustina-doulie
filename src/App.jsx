@@ -4,7 +4,7 @@ import Product from './pages/landing/components/product';
 import Showcase from './pages/landing/components/showcase';
 import Landing from './pages/landing';
 import Blog from './pages/landing/components/blog';
-
+import BoafoWidgetInitializer from './components/BoafoWidgetInitializer';
 
 function App() {
   
@@ -38,7 +38,10 @@ function App() {
   ])
 
   return (
-    <RouterProvider router={router}/>
+    <>
+      <BoafoWidgetInitializer />
+      <RouterProvider router={router}/>
+    </>
   )
 }
 
